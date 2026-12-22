@@ -140,7 +140,7 @@ html[data-lang="bn"] figcaption b{font-family:var(--f-bn-display);font-weight:70
 
 /* rsvp */
 .rsvp{background:var(--sindoor);color:var(--paper);padding:var(--pad) clamp(1.25rem,5vw,3rem);position:relative;overflow:hidden}
-.rsvp::before{content:"";position:absolute;width:520px;height:520px;left:-200px;bottom:-220px;background:url(assets/alpona.webp) center/cover;border-radius:50%;opacity:.35}
+.rsvp::before{content:"";position:absolute;width:520px;height:520px;left:-200px;bottom:-220px;background:url(alpona.webp) center/cover;border-radius:50%;opacity:.35}
 .rsvp-inner{position:relative;max-width:640px;margin:0 auto}
 form{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.25rem}
 form label{display:grid;gap:.35rem;font-size:var(--text-sm)}
