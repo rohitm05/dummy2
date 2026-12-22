@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="bn" data-lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>শুভ বিবাহ · Arnab & Rupsha · Kolkata 2027</title>
+<meta name="description" content="The Banerjee family invites you to the wedding of Arnab with Rupsha in Kolkata, February 2027 — Aiburobhat, Gaye Holud, Borjatri, Biye and Bou Bhaat.">
+<meta property="og:title" content="শুভ বিবাহ · Arnab & Rupsha">
+<meta property="og:description" content="Join the Banerjee family in Kolkata for Arnab and Rupsha's wedding, 10–14 February 2027.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@600;700;800&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=gambetta@400,500,600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="intro" id="intro" hidden>
+  <div class="intro-inner">
+    <img src="assets/alpona.webp" alt="" class="intro-alpona" aria-hidden="true">
+    <p class="pranam">॥ শ্রী শ্রী প্রজাপতয়ে নমঃ ॥</p>
+    <p class="shubho">শুভ বিবাহ</p>
+    <p class="intro-names">Arnab <em>&</em> Rupsha</p>
+    <p class="intro-from"><span class="t-bn">বন্দ্যোপাধ্যায় পরিবারের পক্ষ থেকে সাদর আমন্ত্রণ</span><span class="t-en">A warm invitation from the Banerjee family</span></p>
+    <button class="btn gold" id="openInvite" type="button"><span class="t-bn">নিমন্ত্রণপত্র খুলুন</span><span class="t-en">Open the invitation</span></button>
+    <button class="intro-quiet" id="openQuiet" type="button"><span class="t-bn">গান ছাড়া খুলুন</span><span class="t-en">Open without music</span></button>
+  </div>
+</div>
+
+<div class="music" id="music" hidden>
+  <button type="button" id="musicBtn" aria-pressed="false" aria-label="Play or pause background music">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="music-label"><b id="musicTitle">বরণডালা সাজা</b><small id="musicArtist">Arundhati · Madhuraa Bhattacharya</small></span>
+  </button>
+</div>
+
+<div class="paar" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="mono" href="#top" aria-label="Home">অ <span>&</span> র</a>
+  <nav aria-label="Sections">
+    <a href="#invite"><span class="t-bn">আমন্ত্রণ</span><span class="t-en">Invitation</span></a>
+    <a href="#events"><span class="t-bn">অনুষ্ঠান</span><span class="t-en">Events</span></a>
+    <a href="#rituals"><span class="t-bn">রীতি</span><span class="t-en">Rituals</span></a>
+    <a href="#venue"><span class="t-bn">ঠিকানা</span><span class="t-en">Venue</span></a>
+    <a href="#rsvp"><span class="t-bn">উত্তর দিন</span><span class="t-en">RSVP</span></a>
+  </nav>
+  <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <img class="hero-art" src="assets/hero.webp" alt="Kalighat-style painting of a Bengali bride hiding her face behind betel leaves beside the groom in a white shola topor" width="1800" height="1200">
+    <div class="hero-copy">
+      <p class="pranam">॥ শ্রী শ্রী প্রজাপতয়ে নমঃ ॥</p>
+      <h1>
+        <span class="shubho">শুভ বিবাহ</span>
+        <span class="names">Arnab <em>&</em> Rupsha</span>
+      </h1>
+      <p class="date-line">
+        <span class="t-bn">শুক্রবার, ২৯ মাঘ ১৪৩৩ · ১২ ফেব্রুয়ারি ২০২৭ · কলকাতা</span>
+        <span class="t-en">Friday, 12 February 2027 · Kolkata</span>
+      </p>
+      <figure class="cal" id="cal" aria-label="Wedding date: Friday 12 February 2027">
+        <figcaption class="cal-head"><span class="t-bn">ফেব্রুয়ারি ২০২৭</span><span class="t-en">February 2027</span></figcaption>
+        <div class="cal-grid" id="calGrid" aria-hidden="true"></div>
+        <svg class="cal-arrow" id="calArrow" viewBox="0 0 64 44" width="64" height="44" aria-hidden="true"><g class="hb">
+          <g class="wing wl"><path d="M22 16 C12 4 0 6 2 14 C3 20 12 22 22 20 Z" fill="#e8c77a" stroke="#c4932f" stroke-width="1.2"/><path d="M20 17 C12 10 6 11 6 14" fill="none" stroke="#c4932f" stroke-width="1"/></g>
+          <g class="wing wr"><path d="M42 16 C52 4 64 6 62 14 C61 20 52 22 42 20 Z" fill="#e8c77a" stroke="#c4932f" stroke-width="1.2"/><path d="M44 17 C52 10 58 11 58 14" fill="none" stroke="#c4932f" stroke-width="1"/></g>
+          <path d="M32 43 C24 35 16 29 16 20 C16 14 20 10 25 10 C28.5 10 31 12 32 15 C33 12 35.5 10 39 10 C44 10 48 14 48 20 C48 29 40 35 32 43 Z" fill="#b3241b" stroke="#8c1a13" stroke-width="1.4"/>
+          <path d="M22 18 C22 15 24 13.5 26.5 13.5" fill="none" stroke="#fbf5ea" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+        </g></svg>
+      </figure>
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div><b id="cd-d">--</b><small><span class="t-bn">দিন</span><span class="t-en">days</span></small></div>
+        <div><b id="cd-h">--</b><small><span class="t-bn">ঘণ্টা</span><span class="t-en">hours</span></small></div>
+        <div><b id="cd-m">--</b><small><span class="t-bn">মিনিট</span><span class="t-en">mins</span></small></div>
+        <div><b id="cd-s">--</b><small><span class="t-bn">সেকেন্ড</span><span class="t-en">secs</span></small></div>
+      </div>
+      <a class="btn" href="#rsvp"><span class="t-bn">নিমন্ত্রণ গ্রহণ করুন</span><span class="t-en">Accept the invitation</span></a>
+    </div>
+  </section>
+
+  <!-- INVITATION -->
+  <section class="invite" id="invite">
+    <div class="card">
+      <img class="alpona-corner" src="assets/alpona.webp" alt="" aria-hidden="true">
+      <p class="kicker"><span class="t-bn">বরপক্ষের সবিনয় নিবেদন</span><span class="t-en">An invitation from the groom's family</span></p>
+      <div class="t-bn letter">
+        <p>মহাশয়/মহাশয়া,</p>
+        <p>শ্রীশ্রী প্রজাপতির কৃপায় আগামী ২৯ মাঘ ১৪৩৩, শুক্রবার, আমাদের একমাত্র পুত্র <strong>শ্রীমান অর্ণব</strong>-এর সহিত শ্রী অমিতাভ ও শ্রীমতী শর্মিষ্ঠা চট্টোপাধ্যায়ের কন্যা <strong>কল্যাণীয়া রূপসা</strong>-র শুভ বিবাহ স্থির হইয়াছে।</p>
+        <p>এই শুভ অনুষ্ঠানে বরযাত্রী হিসেবে এবং আগামী ১ ফাল্গুন, রবিবার, বৌভাতের প্রীতিভোজে আপনার সপরিবারে উপস্থিতি ও আশীর্বাদ একান্ত কাম্য।</p>
+        <p class="sign">বিনীত<br>শ্রী সুব্রত ও শ্রীমতী মিতালী বন্দ্যোপাধ্যায়</p>
+      </div>
+      <div class="t-en letter">
+        <p>Dear friends and family,</p>
+        <p>By the grace of Lord Prajapati, the marriage of our only son <strong>Arnab</strong> with <strong>Rupsha</strong>, daughter of Mr. Amitabha and Mrs. Sharmistha Chatterjee, will be solemnised on Friday, 12 February 2027.</p>
+        <p>We warmly invite you and your family to join the borjatri (the groom's wedding party) and to bless the couple at the Bou Bhaat reception on Sunday, 14 February.</p>
+        <p class="sign">With warm regards,<br>Subrata &amp; Mitali Banerjee</p>
+      </div>
+    </div>
+
+    <div class="couple">
+      <article>
+        <figure class="portrait"><img id="groomPhoto" data-alt="Portrait of Arnab Banerjee" alt="" width="240" height="300" decoding="async"></figure>
+        <p class="role"><span class="t-bn">পাত্র</span><span class="t-en">The groom</span></p>
+        <h2>Arnab Banerjee</h2>
+        <p><span class="t-bn">শ্রী সুব্রত ও শ্রীমতী মিতালী বন্দ্যোপাধ্যায়ের পুত্র · বেহালা, কলকাতা</span><span class="t-en">Son of Subrata &amp; Mitali Banerjee · Behala, Kolkata</span></p>
+      </article>
+      <div class="knot" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="56" height="56"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="32" r="14"/><circle cx="40" cy="32" r="14"/><path d="M32 6v6M32 52v6M6 32h4M54 32h4"/></g><circle cx="32" cy="32" r="3" fill="currentColor"/></svg>
+      </div>
+      <article>
+        <figure class="portrait"><img id="bridePhoto" data-alt="Portrait of Rupsha Chatterjee" alt="" width="240" height="300" decoding="async"></figure>
+        <p class="role"><span class="t-bn">পাত্রী</span><span class="t-en">The bride</span></p>
+        <h2>Rupsha Chatterjee</h2>
+        <p><span class="t-bn">শ্রী অমিতাভ ও শ্রীমতী শর্মিষ্ঠা চট্টোপাধ্যায়ের কন্যা · সল্টলেক, কলকাতা</span><span class="t-en">Daughter of Amitabha &amp; Sharmistha Chatterjee · Salt Lake, Kolkata</span></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="events" id="events">
+    <div class="sec-head">
+      <p class="kicker"><span class="t-bn">অনুষ্ঠানসূচি</span><span class="t-en">The celebrations</span></p>
+      <h2><span class="t-bn">বরের বাড়ির আনন্দ</span><span class="t-en">Celebrations at the groom's home</span></h2>
+    </div>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <!-- RITUALS -->
+  <section class="rituals" id="rituals">
+    <div class="sec-head light">
+      <p class="kicker"><span class="t-bn">বাঙালি বিয়ের রীতি</span><span class="t-en">A guide for our guests</span></p>
+      <h2><span class="t-bn">যা যা দেখবেন</span><span class="t-en">What you'll witness</span></h2>
+    </div>
+    <div class="ritual-grid">
+      <figure class="r1">
+        <img src="assets/gaye_holud.webp" alt="Women applying turmeric paste to the groom at Gaye Holud, beside a tattva fish dressed as a bride" width="1100" height="733">
+        <figcaption><b><span class="t-bn">গায়ে হলুদ</span><span class="t-en">Gaye Holud</span></b><span class="t-bn">বিয়ের সকালে প্রথমে বরকে হলুদ মাখানো হয়। সেই হলুদ, শাড়ি-গয়না আর সাজানো রুই মাছ তত্ত্ব হয়ে যায় কনের বাড়ি।</span><span class="t-en">On the wedding morning the groom is anointed first. The same turmeric then travels to the bride's home with the tattva — saris, gifts and a rohu fish dressed as a bride.</span></figcaption>
+      </figure>
+      <figure class="r2">
+        <img src="assets/saat_paak.webp" alt="Bride carried on a wooden piri circling the groom seven times" width="1100" height="733">
+        <figcaption><b><span class="t-bn">সাত পাক ও শুভদৃষ্টি</span><span class="t-en">Saat Paak &amp; Shubho Drishti</span></b><span class="t-bn">পিঁড়িতে বসা কনেকে ভাইয়েরা সাত পাক ঘোরান, তারপর পানপাতা সরিয়ে প্রথম দৃষ্টি বিনিময়।</span><span class="t-en">Seated on a wooden piri, the bride is carried around the groom seven times, then lowers the betel leaves for their first glance.</span></figcaption>
+      </figure>
+      <figure class="r3">
+        <img src="assets/sindoor.webp" alt="Groom applying sindoor in the bride's hair parting" width="1100" height="880">
+        <figcaption><b><span class="t-bn">সিঁদুর দান</span><span class="t-en">Sindoor Daan</span></b><span class="t-bn">বর কনের সিঁথিতে সিঁদুর পরিয়ে দেন — বিবাহের পবিত্র মুহূর্ত।</span><span class="t-en">The groom applies vermilion to the bride's hair parting, sealing the marriage.</span></figcaption>
+      </figure>
+      <figure class="r4">
+        <img src="assets/boubhat.webp" alt="Banana-leaf feast with fish curry, mishti doi and rosogolla" width="1100" height="733">
+        <figcaption><b><span class="t-bn">বৌভাত</span><span class="t-en">Bou Bhaat</span></b><span class="t-bn">আমাদের বাড়িতে নতুন বউ প্রথমবার সবাইকে অন্ন পরিবেশন করবেন — তারপর জমিয়ে প্রীতিভোজ।</span><span class="t-en">In our home, the new bride serves rice to the family for the first time — followed by the reception feast.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- VENUE -->
+  <section class="venue" id="venue">
+    <div class="sec-head">
+      <p class="kicker"><span class="t-bn">ঠিকানা</span><span class="t-en">Getting there</span></p>
+      <h2><span class="t-bn">কোথায় আসবেন</span><span class="t-en">Venues</span></h2>
+    </div>
+    <div class="venue-wrap">
+      <div class="venue-list" id="venueList" role="tablist" aria-label="Venues"></div>
+      <div class="map">
+        <iframe id="mapFrame" title="Venue map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src=""></iframe>
+      </div>
+    </div>
+    <div class="tips">
+      <div><b><span class="t-bn">পোশাক</span><span class="t-en">Dress code</span></b><p><span class="t-bn">বিয়ের রাতে লাল, সোনালি বা ঘিয়ে রঙের ঐতিহ্যবাহী পোশাক; গায়ে হলুদে হলুদ।</span><span class="t-en">Traditional wear in reds, golds and ivory for the wedding night; yellow for Gaye Holud.</span></p></div>
+      <div><b><span class="t-bn">যাতায়াত</span><span class="t-en">Travel</span></b><p><span class="t-bn">বরযাত্রীর বাস বিকেল ৫:৩০-এ বেহালার বাড়ি থেকে ছাড়বে। নিকটতম বিমানবন্দর: কলকাতা (CCU)।</span><span class="t-en">The borjatri bus leaves the groom's home in Behala at 5:30 PM. Nearest airport: Kolkata (CCU).</span></p></div>
+      <div><b><span class="t-bn">থাকার ব্যবস্থা</span><span class="t-en">Stay</span></b><p><span class="t-bn">দূর থেকে আসা অতিথিদের জন্য ঘর রাখা আছে — RSVP-তে জানিয়ে দিন।</span><span class="t-en">Rooms are held for outstation guests — just mention it in your RSVP.</span></p></div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="rsvp" id="rsvp">
+    <div class="rsvp-inner">
+      <div class="sec-head light">
+        <p class="kicker"><span class="t-bn">উত্তরের অপেক্ষায়</span><span class="t-en">Kindly reply by 25 January 2027</span></p>
+        <h2><span class="t-bn">আসছেন তো?</span><span class="t-en">Will you join us?</span></h2>
+      </div>
+      <form id="rsvpForm" novalidate>
+        <label><span class="t-bn">আপনার নাম</span><span class="t-en">Your name</span>
+          <input name="name" required autocomplete="name"></label>
+        <label><span class="t-bn">ফোন নম্বর</span><span class="t-en">Phone</span>
+          <input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91"></label>
+        <fieldset>
+          <legend><span class="t-bn">উপস্থিতি</span><span class="t-en">Attendance</span></legend>
+          <label class="pill"><input type="radio" name="attend" value="yes" checked><span><span class="t-bn">অবশ্যই আসছি</span><span class="t-en">Joyfully attending</span></span></label>
+          <label class="pill"><input type="radio" name="attend" value="no"><span><span class="t-bn">আসতে পারছি না</span><span class="t-en">Regretfully declining</span></span></label>
+        </fieldset>
+        <fieldset id="eventChecks">
+          <legend><span class="t-bn">কোন অনুষ্ঠানে আসবেন</span><span class="t-en">Which events</span></legend>
+        </fieldset>
+        <label><span class="t-bn">অতিথির সংখ্যা</span><span class="t-en">Number of guests</span>
+          <input name="guests" type="number" min="1" max="10" value="2"></label>
+        <label class="pill full-pill"><input type="checkbox" name="bus" value="yes"><span><span class="t-bn">বরযাত্রীর বাসে যাব</span><span class="t-en">I'll take the borjatri bus</span></span></label>
+        <label class="full"><span class="t-bn">বর-কনের জন্য শুভেচ্ছা</span><span class="t-en">A wish for the couple</span>
+          <textarea name="note" rows="3"></textarea></label>
+        <p class="err" id="formErr" role="alert"></p>
+        <button class="btn gold" type="submit"><span class="t-bn">হোয়াটসঅ্যাপে পাঠান</span><span class="t-en">Send via WhatsApp</span></button>
+      </form>
+      <div class="thanks" id="thanks" hidden>
+        <p class="shubho small">ধন্যবাদ</p>
+        <p><span class="t-bn">আপনার উত্তর তৈরি — হোয়াটসঅ্যাপে পাঠিয়ে দিন। দেখা হবে বিয়েবাড়িতে।</span><span class="t-en">Your reply is ready — just hit send in WhatsApp. See you at the biye-bari.</span></p>
+        <a class="btn gold" id="waLink" href="#" target="_blank" rel="noopener"><span class="t-bn">হোয়াটসঅ্যাপ খুলুন</span><span class="t-en">Open WhatsApp</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="shubho small">অর্ণব ও রূপসা</p>
+  <p><span class="t-bn">প্রশ্ন থাকলে: সৌরভ (বরের খুড়তুতো দাদা) · +৯১ ৯৮৩০০ ০০০০০</span><span class="t-en">Questions? Call Sourav (groom's cousin brother) · +91 98300 00000</span></p>
+  <p class="hash">#ArnabWedsRupsha</p>
+</footer>
+<div class="paar" aria-hidden="true"></div>
+
+<script src="app.js"></script>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  const PICK_CAPABILITIES = ["pick"];
+  const PICK_CHAIN_LENGTH = 4;
+  const PICK_MAX_TEXT_CHARS = 120;
+  const PICK_MAX_HTML_CHARS = 300;
+
+  function truncate(value, maxChars) {
+    return value.length > maxChars ? value.slice(0, maxChars - 1) + "…" : value;
+  }
+
+  function isPickableElement(element) {
+    return (
+      element instanceof Element &&
+      element !== document.documentElement &&
+      element !== document.body
+    );
+  }
+
+  function resolvePickTarget(x, y) {
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+    const element = document.elementFromPoint(x, y);
+    return isPickableElement(element) ? element.closest("svg") || element : null;
+  }
+
+  function pickLabel(element) {
+    if (element.id) return element.localName + "#" + element.id;
+    return [element.localName].concat(Array.from(element.classList).slice(0, 2)).join(".");
+  }
+
+  // Only attributes that help find the element in source. data-* values and URL
+  // query strings or fragments can carry tokens.
+  const PICK_ATTRIBUTES = new Set([
+    "id",
+    "class",
+    "name",
+    "type",
+    "role",
+    "alt",
+    "aria-label",
+    "href",
+    "src",
+  ]);
+
+  function pickAttributeValue(attribute) {
+    return attribute.name === "href" || attribute.name === "src"
+      ? attribute.value.split(/[?#]/)[0]
+      : attribute.value;
+  }
+
+  function describePickElement(element) {
+    const chain = [];
+    for (
+      let current = element;
+      isPickableElement(current) && chain.length < PICK_CHAIN_LENGTH;
+      current = current.parentElement
+    ) {
+      chain.unshift(current);
+    }
+    const attributes = Array.from(element.attributes)
+      .filter((attribute) => PICK_ATTRIBUTES.has(attribute.name))
+      .map((attribute) => ` ${attribute.name}="${pickAttributeValue(attribute).replace(/"/g, "&quot;")}"`)
+      .join("");
+    const text = (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim();
+    return {
+      chain: chain.map(pickLabel),
+      html: truncate(`<${element.localName}${attributes}>`, PICK_MAX_HTML_CHARS),
+      text: text ? truncate(text, PICK_MAX_TEXT_CHARS) : undefined,
+    };
+  }
+
+  // Hover asks once per frame, and innerText on a large section forces layout,
+  // so only the rect is re-read while the pointer stays on the same element.
+  // Clicks ask for fresh details since the page may have changed the element.
+  let lastPick = null;
+
+  function describePickTarget(element, fresh) {
+    if (fresh || lastPick?.element !== element) {
+      lastPick = { element, details: describePickElement(element) };
+    }
+    const rect = element.getBoundingClientRect();
+    return {
+      rect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      ...lastPick.details,
+    };
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+      capabilities: PICK_CAPABILITIES,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_PICK") {
+      const element = resolvePickTarget(event.data.x, event.data.y);
+      postToTrustedTop({
+        type: "INLINE_EDIT_PICK_RESULT",
+        seq: event.data.seq,
+        target: element ? describePickTarget(element, event.data.fresh === true) : null,
+      });
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
