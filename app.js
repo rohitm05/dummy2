@@ -1,6 +1,6 @@
 /* ===== Edit wedding details here ===== */
 const CONFIG = {
-  weddingStart: "2027-02-12T20:45:00+05:30",   // Lagna (auspicious time)
+  weddingStart: "2027-12-23T20:45:00+05:30",   // Lagna (auspicious time)
   whatsapp: "919830000000",                    // RSVP number, country code, no +
   // Groom & bride photos (shown above their names). Paste an image link: "https://…" or a file like "assets/groom.webp".
   // Leave "" to show the built-in placeholder. A link that fails to load also falls back to the placeholder.
