@@ -10,8 +10,8 @@ const CONFIG = {
   },
   // Background music: one song per language. The song switches when the guest changes language.
   music: {
-    bn: { file: "assets/barondala.mp3",  title: "বরণডালা সাজা", artist: "Arundhati · Madhuraa Bhattacharya" },
-    en: { file: "assets/aaj-sajeya.mp3", title: "Aaj Sajeya",   artist: "" }
+    bn: { file: "barondala.mp3",  title: "বরণডালা সাজা", artist: "Arundhati · Madhuraa Bhattacharya" },
+    en: { file: "aaj-sajeya.mp3", title: "Aaj Sajeya",   artist: "" }
   },
   venues: [
     { id: "groom", bn: "বরের বাড়ি", en: "Groom's home",
